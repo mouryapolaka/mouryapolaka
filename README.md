@@ -1,6 +1,6 @@
 # Hi, I am Mourya 👋
 
-[![Website](https://img.shields.io/website?label=www.mouryapolaka.com&style=for-the-badge&url=https%3A%2F%2Fcodestackr.com)](http://www.mouryapolaka.com/)
+[![Website](https://img.shields.io/website?label=mouryapolaka.github.io&style=for-the-badge&url=https%3A%2F%2Fmouryapolaka.github.io)](https://mouryapolaka.github.io/)
 
 ## Languages and Tools
 <img align="left" alt="PYTHON" width="30px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
@@ -34,16 +34,3 @@
 
 <br />
 <br />
-
-## My Other Pages
-[<img align="left" alt="MouryaPolaka | Website" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]
-[<img align="left" alt="MouryaPolaka | Kaggle" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/kaggle.svg" />][kaggle]
-[<img align="left" alt="MouryaPolaka | Medium" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" />][medium]
-[<img align="left" alt="MouryaPolaka | Kaggle" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="MouryaPolaka | Medium" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[kaggle]: https://www.kaggle.com/mouryap
-[medium]: https://medium.com/@mourya.polaka
-[website]: http://www.mouryapolaka.com/
-[twitter]: https://twitter.com/mourya_polaka
-[linkedin]: https://www.linkedin.com/in/mouryapol/
